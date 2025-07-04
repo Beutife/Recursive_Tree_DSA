@@ -1,0 +1,24 @@
+in order transversal
+LPR - left parent right
+
+Preorder transversal
+PLR
+
+Postorder transversal
+LRP
+
+Full 
+-7 11 12 13 14 15 19
+
+perfect full bal comp
+3,7,9, 11, 13, 15, 19
+
+leetcode.io/
+
+Binary search tree
+ mm
+ everythin on right os greater than parent 
+
+ and on left everything is less than parent 
+
+ ===
